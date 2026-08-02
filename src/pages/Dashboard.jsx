@@ -2,13 +2,20 @@ import Navbar from "../components/Navbar";
 import DashboardCard from "../components/DashboardCard";
 import TaskList from "../components/TaskList";
 
+function getGreeting() {
+  const hour = new Date().getHours();
+  if (hour < 12) return "Good Morning";
+  if (hour < 17) return "Good Afternoon";
+  return "Good Evening";
+}
+
 function Dashboard() {
   return (
     <main className="content">
       <Navbar />
 
       <h1 className="welcome-title">
-        👋 Good Morning, Yash
+        👋 {getGreeting()}, Yash
       </h1>
 
       <p className="welcome-subtitle">
