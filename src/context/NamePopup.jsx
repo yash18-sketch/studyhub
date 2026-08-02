@@ -16,11 +16,11 @@ function NamePopup() {
     <div className="name-popup-overlay">
       <div className="name-popup-card">
         <h2>👋 Welcome to StudyHub!</h2>
-        <p>Aapka naam kya hai?</p>
+        <p>please Enter YSour Name</p>
         <input
           type="text"
           className="add-task-input"
-          placeholder="Apna naam likhein"
+          placeholder="NAME..."
           value={input}
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && handleSubmit()}
