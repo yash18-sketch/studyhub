@@ -1,7 +1,11 @@
 import { useTheme } from "../context/ThemeContext";
+import { useUser } from "../context/UserContext";
 
 function Navbar() {
   const { theme, toggleTheme } = useTheme();
+  const { userName } = useUser();
+
+  const initial = userName ? userName.charAt(0).toUpperCase() : "?";
 
   return (
     <div className="navbar">
@@ -11,7 +15,7 @@ function Navbar() {
           {theme === "dark" ? "☀️" : "🌙"}
         </span>
         <span className="bell">🔔</span>
-        <div className="avatar">Y</div>
+        <div className="avatar">{initial}</div>
       </div>
     </div>
   );

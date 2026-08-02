@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 import "./App.css";
 import { useTheme } from "./context/ThemeContext";
 import Sidebar from "./components/Sidebar";
+import NamePopup from "./context/NamePopup";
 import Dashboard from "./pages/Dashboard";
 import Tasks from "./pages/Tasks";
 import Timetable from "./pages/Timetable";
@@ -14,6 +15,7 @@ function App() {
 
   return (
     <div className="app" data-theme={theme}>
+      <NamePopup />
       <Sidebar />
       <Routes>
         <Route path="/" element={<Dashboard />} />

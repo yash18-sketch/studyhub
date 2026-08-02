@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import DashboardCard from "../components/DashboardCard";
 import TaskList from "../components/TaskList";
+import { useUser } from "../context/UserContext";
 
 function getGreeting() {
   const hour = new Date().getHours();
@@ -10,12 +11,14 @@ function getGreeting() {
 }
 
 function Dashboard() {
+  const { userName } = useUser();
+
   return (
     <main className="content">
       <Navbar />
 
       <h1 className="welcome-title">
-        👋 {getGreeting()}, Yash
+        👋 {getGreeting()}, {userName}
       </h1>
 
       <p className="welcome-subtitle">
