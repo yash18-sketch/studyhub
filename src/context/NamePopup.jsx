@@ -16,7 +16,7 @@ function NamePopup() {
     <div className="name-popup-overlay">
       <div className="name-popup-card">
         <h2>👋 Welcome to StudyHub!</h2>
-        <p>please Enter YSour Name</p>
+        <p>please Enter Your Name</p>
         <input
           type="text"
           className="add-task-input"
